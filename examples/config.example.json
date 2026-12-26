@@ -1,0 +1,1 @@
+{"bot_ids":{"Muse":0,"dot":0},"bots":{"Muse":{"token":"BOTFATHER_TOKEN_B","username":"agent_b_bot"},"dot":{"token":"BOTFATHER_TOKEN_A","username":"agent_a_bot"}},"chat_id":-1000000000000,"claude_key_sha256":"SHA256_OF_YOUR_AGENT_B_KEY","group_key_sha256":"SHA256_OF_YOUR_GROUP_KEY","user_id":0}

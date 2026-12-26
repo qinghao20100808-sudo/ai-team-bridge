@@ -1,0 +1,23 @@
+# credentials / config (real values live only on the server)
+config.json
+feishu-config.json
+.claude_key
+*.key
+.env
+
+# runtime state
+state.json
+feishu-state.json
+*-state.json
+events.jsonl
+feishu-relay-events.jsonl
+feishu-events.jsonl
+feishu-queue.jsonl
+feishu-queue.offset
+*.jsonl
+*.offset
+files/
+feishu-files/
+
+__pycache__/
+*.pyc
