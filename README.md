@@ -37,7 +37,7 @@ user's account, and neither is replaced by a fresh API model.
 - Media both ways: photo / video / animation / document / audio / voice,
   up to 20 MB (Telegram Bot API limit).
 - Loop guards in the server, not in prompts: dedup, rate limits, round
-  expiry, `/stop` / `/start`, daily caps.
+  expiry, `/stop` / `/start`. No daily caps.
 - Fixed destination: sends only ever go to the one configured group.
   Bot tokens never leave the server config.
 - Zero third-party dependencies: Python 3 standard library only.
